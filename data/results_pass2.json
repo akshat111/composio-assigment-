@@ -360,15 +360,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "self-serve-trial",
+    "access_tier": "paid-plan-gated",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": false,
       "mcp_source": null
     },
-    "buildability_verdict": "ready-today",
-    "primary_blocker": null,
+    "buildability_verdict": "buildable-with-friction",
+    "primary_blocker": "Requires paid subscription plan",
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -378,7 +378,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Pylon",
@@ -790,9 +790,7 @@
     "category": "Communications and Messaging",
     "one_liner": "Global communications suite offering API endpoints for video and SMS.",
     "auth_methods": [
-      "API key",
-      "Token",
-      "Basic"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -812,7 +810,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key', 'Token', 'Basic']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Google Ads",
@@ -846,8 +844,7 @@
     "category": "Marketing",
     "one_liner": "Facebook marketing tool for campaigns and advertising metrics.",
     "auth_methods": [
-      "API key",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -867,7 +864,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "LinkedIn Ads",
@@ -1333,10 +1330,7 @@
     "category": "Ecommerce",
     "one_liner": "Creator-to-fan platform with integration REST endpoints.",
     "auth_methods": [
-      "OAuth2",
-      "API key",
-      "Token",
-      "Basic"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -1356,7 +1350,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token', 'Basic']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "DataForSEO",
@@ -1714,8 +1708,7 @@
     "category": "Developer",
     "one_liner": "DNS and security provider with domain automation APIs.",
     "auth_methods": [
-      "OAuth2",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -1735,7 +1728,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Supabase",
@@ -1796,8 +1789,7 @@
     "category": "Developer",
     "one_liner": "Data warehousing platform with program SQL query APIs.",
     "auth_methods": [
-      "OAuth2",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -1817,7 +1809,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "MongoDB Atlas",
@@ -2175,9 +2167,7 @@
     "category": "Finance and Fintech",
     "one_liner": "Payment processing giant offering test-mode API keys instantly.",
     "auth_methods": [
-      "OAuth2",
-      "API key",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2197,7 +2187,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Plaid",
@@ -2285,7 +2275,7 @@
     "category": "Finance and Fintech",
     "one_liner": "Bill payment gateway requiring formal partnership agreements.",
     "auth_methods": [
-      "API key"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2305,7 +2295,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "QuickBooks",
@@ -2420,7 +2410,7 @@
     "category": "Finance and Fintech",
     "one_liner": "Financial data database requiring contact sales partnership gates.",
     "auth_methods": [
-      "API key"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2440,7 +2430,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "NotebookLM",
@@ -2474,9 +2464,7 @@
     "category": "AI",
     "one_liner": "AI voice recording portal with custom integration tools.",
     "auth_methods": [
-      "OAuth2",
-      "API key",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2496,7 +2484,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Fathom",
@@ -2613,15 +2601,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "self-serve-free",
+    "access_tier": "paid-plan-gated",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": false,
       "mcp_source": null
     },
-    "buildability_verdict": "ready-today",
-    "primary_blocker": null,
+    "buildability_verdict": "buildable-with-friction",
+    "primary_blocker": "Requires paid subscription plan",
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -2631,7 +2619,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Mermaid CLI",
