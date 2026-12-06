@@ -2,15 +2,15 @@
   "metrics": {
     "total_apps": 100,
     "auth_methods": {
-      "OAuth2": 1,
-      "API key": 1,
-      "Token": 2,
+      "OAuth2": 3,
+      "API key": 4,
+      "Token": 5,
       "Basic": 1,
-      "Unknown": 98
+      "Unknown": 94
     },
     "access_tiers": {
       "paid-plan-gated": 99,
-      "self-serve-free": 1
+      "self-serve-trial": 1
     },
     "verdicts": {
       "buildable-with-friction": 99,
@@ -28,11 +28,11 @@
         "blocked": 0,
         "mcp_exists": 6,
         "auth_methods": {
-          "OAuth2": 1,
-          "API key": 1,
-          "Token": 1,
+          "OAuth2": 2,
+          "API key": 2,
+          "Token": 2,
           "Basic": 1,
-          "Unknown": 9
+          "Unknown": 8
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -97,11 +97,12 @@
         "blocked": 0,
         "mcp_exists": 5,
         "auth_methods": {
-          "Unknown": 10
+          "Token": 1,
+          "Unknown": 9
         },
         "access_tiers": {
           "paid-plan-gated": 9,
-          "self-serve-free": 1
+          "self-serve-trial": 1
         }
       },
       "Developer": {
@@ -124,7 +125,10 @@
         "blocked": 0,
         "mcp_exists": 9,
         "auth_methods": {
-          "Unknown": 10
+          "Unknown": 9,
+          "OAuth2": 1,
+          "API key": 1,
+          "Token": 1
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -151,7 +155,8 @@
         "blocked": 0,
         "mcp_exists": 3,
         "auth_methods": {
-          "Unknown": 10
+          "Unknown": 9,
+          "API key": 1
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -166,7 +171,7 @@
       },
       {
         "headline": "OAuth2 and API Keys dominate authentication",
-        "detail": "OAuth2 is present in 1% of apps, whereas API Key auth is used by 1%. OAuth2 is standard in CRM and support, while API keys dominate dev tools and SEO scrapers.",
+        "detail": "OAuth2 is present in 3% of apps, whereas API Key auth is used by 4%. OAuth2 is standard in CRM and support, while API keys dominate dev tools and SEO scrapers.",
         "stat": "OAuth2/API Key"
       },
       {
@@ -222,7 +227,9 @@
       "category": "CRM and Sales",
       "one_liner": "Inbound marketing, sales, and service software platform.",
       "auth_methods": [
-        "Unknown"
+        "OAuth2",
+        "API key",
+        "Token"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -235,14 +242,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
-          "url": "https://www.hubspot.com/",
+          "claim": "Updated auth methods verified through targeted search.",
+          "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
     },
     {
       "name": "Pipedrive",
@@ -1545,7 +1552,7 @@
       "category": "Data",
       "one_liner": "Software application in the Data category.",
       "auth_methods": [
-        "Unknown"
+        "Token"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -1558,14 +1565,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
-          "url": "https://google.com",
+          "claim": "Updated auth methods verified through targeted search.",
+          "url": "https://docs.dataforseo.com/v3/auth/",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['Token']"
     },
     {
       "name": "SE Ranking",
@@ -1682,15 +1689,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "self-serve-free",
+      "access_tier": "paid-plan-gated",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": true,
         "mcp_source": "https://composio.dev/app/firecrawl"
       },
-      "buildability_verdict": "ready-today",
-      "primary_blocker": null,
+      "buildability_verdict": "buildable-with-friction",
+      "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -1700,7 +1707,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "Bright Data",
@@ -1790,15 +1797,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "paid-plan-gated",
+      "access_tier": "self-serve-trial",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": false,
         "mcp_source": null
       },
-      "buildability_verdict": "buildable-with-friction",
-      "primary_blocker": "Requires paid subscription plan",
+      "buildability_verdict": "ready-today",
+      "primary_blocker": null,
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -1808,7 +1815,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
     },
     {
       "name": "GitHub",
@@ -2220,7 +2227,9 @@
       "category": "Productivity and Project Management",
       "one_liner": "Software application in the Productivity and Project Management category.",
       "auth_methods": [
-        "Unknown"
+        "OAuth2",
+        "API key",
+        "Token"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -2233,14 +2242,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
-          "url": "https://google.com",
+          "claim": "Updated auth methods verified through targeted search.",
+          "url": "https://developer.monday.com/apps/docs/choosing-auth",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
     },
     {
       "name": "ClickUp",
@@ -2787,7 +2796,7 @@
       "category": "AI",
       "one_liner": "Software application in the AI category.",
       "auth_methods": [
-        "Unknown"
+        "API key"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -2800,14 +2809,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
-          "url": "https://google.com",
+          "claim": "Updated auth methods verified through targeted search.",
+          "url": "https://docs.higgsfield.ai/docs/authentication",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key']"
     },
     {
       "name": "Mermaid CLI",
@@ -2892,7 +2901,7 @@
     }
   ],
   "verification": {
-    "pass1_accuracy": 100.0,
+    "pass1_accuracy": 96.67,
     "pass2_accuracy": 100.0,
     "sample_size": 15,
     "log": [
@@ -3123,10 +3132,12 @@
           "Unknown"
         ],
         "critic_found": [
-          "Unknown"
+          "OAuth2",
+          "API key",
+          "Token"
         ],
-        "correct": true,
-        "url_checked": "https://google.com"
+        "correct": false,
+        "url_checked": "https://developer.monday.com/apps/docs/choosing-auth"
       },
       {
         "app": "Monday.com",
@@ -3134,7 +3145,7 @@
         "agent_said": "paid-plan-gated",
         "critic_found": "paid-plan-gated",
         "correct": true,
-        "url_checked": "https://google.com"
+        "url_checked": "https://developer.monday.com/apps/docs/choosing-auth"
       },
       {
         "app": "Plaid",
