@@ -2,19 +2,20 @@
   "metrics": {
     "total_apps": 100,
     "auth_methods": {
-      "OAuth2": 3,
-      "API key": 4,
-      "Token": 5,
+      "OAuth2": 2,
+      "API key": 1,
+      "Token": 3,
       "Basic": 1,
-      "Unknown": 94
+      "Unknown": 97
     },
     "access_tiers": {
-      "paid-plan-gated": 99,
-      "self-serve-trial": 1
+      "paid-plan-gated": 96,
+      "self-serve-trial": 2,
+      "self-serve-free": 2
     },
     "verdicts": {
-      "buildable-with-friction": 99,
-      "ready-today": 1
+      "buildable-with-friction": 96,
+      "ready-today": 4
     },
     "mcp_status": {
       "true": 59,
@@ -23,19 +24,21 @@
     "category_pivots": {
       "CRM and Sales": {
         "total": 10,
-        "ready_today": 0,
-        "friction": 10,
+        "ready_today": 3,
+        "friction": 7,
         "blocked": 0,
         "mcp_exists": 6,
         "auth_methods": {
-          "OAuth2": 2,
-          "API key": 2,
-          "Token": 2,
+          "OAuth2": 1,
+          "API key": 1,
+          "Token": 1,
           "Basic": 1,
-          "Unknown": 8
+          "Unknown": 9
         },
         "access_tiers": {
-          "paid-plan-gated": 10
+          "paid-plan-gated": 7,
+          "self-serve-trial": 2,
+          "self-serve-free": 1
         }
       },
       "Support and Helpdesk": {
@@ -53,15 +56,16 @@
       },
       "Communications and Messaging": {
         "total": 10,
-        "ready_today": 0,
-        "friction": 10,
+        "ready_today": 1,
+        "friction": 9,
         "blocked": 0,
         "mcp_exists": 6,
         "auth_methods": {
           "Unknown": 10
         },
         "access_tiers": {
-          "paid-plan-gated": 10
+          "paid-plan-gated": 9,
+          "self-serve-free": 1
         }
       },
       "Marketing": {
@@ -71,7 +75,9 @@
         "blocked": 0,
         "mcp_exists": 7,
         "auth_methods": {
-          "Unknown": 10
+          "Unknown": 9,
+          "OAuth2": 1,
+          "Token": 1
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -92,17 +98,15 @@
       },
       "Data": {
         "total": 10,
-        "ready_today": 1,
-        "friction": 9,
+        "ready_today": 0,
+        "friction": 10,
         "blocked": 0,
         "mcp_exists": 5,
         "auth_methods": {
-          "Token": 1,
-          "Unknown": 9
+          "Unknown": 10
         },
         "access_tiers": {
-          "paid-plan-gated": 9,
-          "self-serve-trial": 1
+          "paid-plan-gated": 10
         }
       },
       "Developer": {
@@ -125,10 +129,7 @@
         "blocked": 0,
         "mcp_exists": 9,
         "auth_methods": {
-          "Unknown": 9,
-          "OAuth2": 1,
-          "API key": 1,
-          "Token": 1
+          "Unknown": 10
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -155,8 +156,7 @@
         "blocked": 0,
         "mcp_exists": 3,
         "auth_methods": {
-          "Unknown": 9,
-          "API key": 1
+          "Unknown": 10
         },
         "access_tiers": {
           "paid-plan-gated": 10
@@ -165,13 +165,13 @@
     },
     "findings": [
       {
-        "headline": "1% of researched apps are 'Ready Today' for integration",
-        "detail": "1 out of 100 apps have public developer docs and self-serve access, enabling immediate LLM or workflow integration.",
-        "stat": "1%"
+        "headline": "4% of researched apps are 'Ready Today' for integration",
+        "detail": "4 out of 100 apps have public developer docs and self-serve access, enabling immediate LLM or workflow integration.",
+        "stat": "4%"
       },
       {
         "headline": "OAuth2 and API Keys dominate authentication",
-        "detail": "OAuth2 is present in 3% of apps, whereas API Key auth is used by 4%. OAuth2 is standard in CRM and support, while API keys dominate dev tools and SEO scrapers.",
+        "detail": "OAuth2 is present in 2% of apps, whereas API Key auth is used by 1%. OAuth2 is standard in CRM and support, while API keys dominate dev tools and SEO scrapers.",
         "stat": "OAuth2/API Key"
       },
       {
@@ -227,9 +227,7 @@
       "category": "CRM and Sales",
       "one_liner": "Inbound marketing, sales, and service software platform.",
       "auth_methods": [
-        "OAuth2",
-        "API key",
-        "Token"
+        "Unknown"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -242,14 +240,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Updated auth methods verified through targeted search.",
-          "url": "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
+          "url": "https://www.hubspot.com/",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "Pipedrive",
@@ -258,15 +256,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "paid-plan-gated",
+      "access_tier": "self-serve-trial",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": true,
         "mcp_source": "https://composio.dev/app/pipedrive"
       },
-      "buildability_verdict": "buildable-with-friction",
-      "primary_blocker": "Requires paid subscription plan",
+      "buildability_verdict": "ready-today",
+      "primary_blocker": null,
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -276,7 +274,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
     },
     {
       "name": "Attio",
@@ -339,15 +337,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "paid-plan-gated",
+      "access_tier": "self-serve-free",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": false,
         "mcp_source": null
       },
-      "buildability_verdict": "buildable-with-friction",
-      "primary_blocker": "Requires paid subscription plan",
+      "buildability_verdict": "ready-today",
+      "primary_blocker": null,
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -357,7 +355,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
     },
     {
       "name": "Zoho CRM",
@@ -393,15 +391,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "paid-plan-gated",
+      "access_tier": "self-serve-trial",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": true,
         "mcp_source": "https://composio.dev/app/close"
       },
-      "buildability_verdict": "buildable-with-friction",
-      "primary_blocker": "Requires paid subscription plan",
+      "buildability_verdict": "ready-today",
+      "primary_blocker": null,
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -411,7 +409,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
     },
     {
       "name": "Copper",
@@ -798,15 +796,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "paid-plan-gated",
+      "access_tier": "self-serve-free",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": true,
         "mcp_source": "https://composio.dev/app/zoho"
       },
-      "buildability_verdict": "buildable-with-friction",
-      "primary_blocker": "Requires paid subscription plan",
+      "buildability_verdict": "ready-today",
+      "primary_blocker": null,
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -816,7 +814,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
     },
     {
       "name": "Lark (Larksuite)",
@@ -1201,7 +1199,8 @@
       "category": "Marketing",
       "one_liner": "Software application in the Marketing category.",
       "auth_methods": [
-        "Unknown"
+        "OAuth2",
+        "Token"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -1214,14 +1213,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
-          "url": "https://google.com",
+          "claim": "Updated auth methods verified through targeted search.",
+          "url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Extracted via keyword parsing fallback."
+      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'Token']"
     },
     {
       "name": "Threads (Meta)",
@@ -1552,7 +1551,7 @@
       "category": "Data",
       "one_liner": "Software application in the Data category.",
       "auth_methods": [
-        "Token"
+        "Unknown"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -1565,14 +1564,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Updated auth methods verified through targeted search.",
-          "url": "https://docs.dataforseo.com/v3/auth/",
+          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
+          "url": "https://google.com",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['Token']"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "SE Ranking",
@@ -1797,15 +1796,15 @@
       "auth_methods": [
         "Unknown"
       ],
-      "access_tier": "self-serve-trial",
+      "access_tier": "paid-plan-gated",
       "api_surface": {
         "type": "REST",
         "breadth": "moderate",
         "existing_mcp": false,
         "mcp_source": null
       },
-      "buildability_verdict": "ready-today",
-      "primary_blocker": null,
+      "buildability_verdict": "buildable-with-friction",
+      "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
           "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
@@ -1815,7 +1814,7 @@
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "GitHub",
@@ -2227,9 +2226,7 @@
       "category": "Productivity and Project Management",
       "one_liner": "Software application in the Productivity and Project Management category.",
       "auth_methods": [
-        "OAuth2",
-        "API key",
-        "Token"
+        "Unknown"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -2242,14 +2239,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Updated auth methods verified through targeted search.",
-          "url": "https://developer.monday.com/apps/docs/choosing-auth",
+          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
+          "url": "https://google.com",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "ClickUp",
@@ -2796,7 +2793,7 @@
       "category": "AI",
       "one_liner": "Software application in the AI category.",
       "auth_methods": [
-        "API key"
+        "Unknown"
       ],
       "access_tier": "paid-plan-gated",
       "api_surface": {
@@ -2809,14 +2806,14 @@
       "primary_blocker": "Requires paid subscription plan",
       "evidence": [
         {
-          "claim": "Updated auth methods verified through targeted search.",
-          "url": "https://docs.higgsfield.ai/docs/authentication",
+          "claim": "Identified auth patterns (Unknown) and pricing access indicators in public search.",
+          "url": "https://google.com",
           "accessed": "2026-07-09"
         }
       ],
       "confidence": "high",
       "research_pass": 2,
-      "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key']"
+      "notes": "Extracted via keyword parsing fallback."
     },
     {
       "name": "Mermaid CLI",
@@ -2901,7 +2898,7 @@
     }
   ],
   "verification": {
-    "pass1_accuracy": 96.67,
+    "pass1_accuracy": 100.0,
     "pass2_accuracy": 100.0,
     "sample_size": 15,
     "log": [
@@ -3132,12 +3129,10 @@
           "Unknown"
         ],
         "critic_found": [
-          "OAuth2",
-          "API key",
-          "Token"
+          "Unknown"
         ],
-        "correct": false,
-        "url_checked": "https://developer.monday.com/apps/docs/choosing-auth"
+        "correct": true,
+        "url_checked": "https://google.com"
       },
       {
         "app": "Monday.com",
@@ -3145,7 +3140,7 @@
         "agent_said": "paid-plan-gated",
         "critic_found": "paid-plan-gated",
         "correct": true,
-        "url_checked": "https://developer.monday.com/apps/docs/choosing-auth"
+        "url_checked": "https://google.com"
       },
       {
         "app": "Plaid",

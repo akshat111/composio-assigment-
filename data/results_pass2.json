@@ -34,9 +34,7 @@
     "category": "CRM and Sales",
     "one_liner": "Inbound marketing CRM offering developer portals for contacts and pipelines.",
     "auth_methods": [
-      "OAuth2",
-      "API key",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -56,7 +54,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Pipedrive",
@@ -65,15 +63,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "paid-plan-gated",
+    "access_tier": "self-serve-trial",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": true,
       "mcp_source": "https://composio.dev/app/pipedrive"
     },
-    "buildability_verdict": "buildable-with-friction",
-    "primary_blocker": "Requires paid subscription plan",
+    "buildability_verdict": "ready-today",
+    "primary_blocker": null,
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -83,7 +81,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Extracted via keyword parsing fallback."
+    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
   },
   {
     "name": "Attio",
@@ -146,15 +144,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "paid-plan-gated",
+    "access_tier": "self-serve-free",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": false,
       "mcp_source": null
     },
-    "buildability_verdict": "buildable-with-friction",
-    "primary_blocker": "Requires paid subscription plan",
+    "buildability_verdict": "ready-today",
+    "primary_blocker": null,
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -164,7 +162,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Extracted via keyword parsing fallback."
+    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
   },
   {
     "name": "Zoho CRM",
@@ -200,15 +198,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "paid-plan-gated",
+    "access_tier": "self-serve-trial",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": true,
       "mcp_source": "https://composio.dev/app/close"
     },
-    "buildability_verdict": "buildable-with-friction",
-    "primary_blocker": "Requires paid subscription plan",
+    "buildability_verdict": "ready-today",
+    "primary_blocker": null,
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -218,7 +216,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Extracted via keyword parsing fallback."
+    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
   },
   {
     "name": "Copper",
@@ -605,15 +603,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "paid-plan-gated",
+    "access_tier": "self-serve-free",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": true,
       "mcp_source": "https://composio.dev/app/zoho"
     },
-    "buildability_verdict": "buildable-with-friction",
-    "primary_blocker": "Requires paid subscription plan",
+    "buildability_verdict": "ready-today",
+    "primary_blocker": null,
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -623,7 +621,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Extracted via keyword parsing fallback."
+    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-free"
   },
   {
     "name": "Lark (Larksuite)",
@@ -1008,7 +1006,8 @@
     "category": "Marketing",
     "one_liner": "Visual discovery network providing image board developer credentials.",
     "auth_methods": [
-      "Unknown"
+      "OAuth2",
+      "Token"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -1028,7 +1027,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Extracted via keyword parsing fallback."
+    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'Token']"
   },
   {
     "name": "Threads (Meta)",
@@ -1359,7 +1358,7 @@
     "category": "Data",
     "one_liner": "SEO data provider offering programmatic search result APIs.",
     "auth_methods": [
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -1379,7 +1378,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "SE Ranking",
@@ -1604,15 +1603,15 @@
     "auth_methods": [
       "Unknown"
     ],
-    "access_tier": "self-serve-trial",
+    "access_tier": "paid-plan-gated",
     "api_surface": {
       "type": "REST",
       "breadth": "moderate",
       "existing_mcp": false,
       "mcp_source": null
     },
-    "buildability_verdict": "ready-today",
-    "primary_blocker": null,
+    "buildability_verdict": "buildable-with-friction",
+    "primary_blocker": "Requires paid subscription plan",
     "evidence": [
       {
         "claim": "Verified official developer API documentation link.",
@@ -1622,7 +1621,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected access_tier from paid-plan-gated to self-serve-trial"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "GitHub",
@@ -2034,9 +2033,7 @@
     "category": "Productivity and Project Management",
     "one_liner": "Team workflow tracker with custom REST API token gates.",
     "auth_methods": [
-      "OAuth2",
-      "API key",
-      "Token"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2056,7 +2053,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['OAuth2', 'API key', 'Token']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "ClickUp",
@@ -2603,7 +2600,7 @@
     "category": "AI",
     "one_liner": "AI video suite offering command line integration endpoints.",
     "auth_methods": [
-      "API key"
+      "Unknown"
     ],
     "access_tier": "paid-plan-gated",
     "api_surface": {
@@ -2623,7 +2620,7 @@
     ],
     "confidence": "high",
     "research_pass": 2,
-    "notes": "Pass 2 corrections: Corrected auth from ['Unknown'] to ['API key']"
+    "notes": "Extracted via keyword parsing fallback."
   },
   {
     "name": "Mermaid CLI",
